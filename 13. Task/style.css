@@ -1,0 +1,26 @@
+.new {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem;
+    
+    max-width: 360px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: white;
+    }
+
+    .btn {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 50px;
+    padding: 10px 16px;
+    border: 1px solid #ccc;
+    background: white;
+    font: inherit;
+    }
+
+    .btn.tall {
+        min-height: 50px;
+    }
