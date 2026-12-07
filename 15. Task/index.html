@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Изучайте основы Frontend на практике с курсом СтартКод.">
+    <link rel="stylesheet" href="./style.css">
+    <title>СтартКод</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__title">Добро пожаловать на СтартКод!</h1>
+        <nav>
+            <ul>
+                <li><a href="#program">Программа</a></li>
+                <li><a href="#advantages">Преимущества</a></li>
+                <li><a href="#request">Оставить заявку</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <main>
+        <section class="program" id="program">
+             <h2>Первый шаг во Frontend</h2>
+              <p>Научись создавать сайты с нуля: от структуры страницы до интерактивных элементов на JavaScript.
+                Разбирай темы постепенно и закрепляй их на небольших проектах.</p>
+                <p>Ты освоишь:</p>
+                <ul>
+                    <li>HTML</li> 
+                    <li>CSS</li>
+                    <li>JS</li> 
+                    <li>TS</li>
+                    
+                </ul>
+                <button>Посмотреть программу</button>
+        </section>
+            
+            
+            <section class="advantages" id="advantages">
+                
+                <h2>Преимущества</h2>
+                <div class="benefits-grid">
+                    <article class="benefit-card">
+                    <h3>Пошаговое обучение</h3>
+                    <p>Изучай Frontend постепенно, начиная с основ HTML и CSS, затем переходя к JavaScript и TypeScript.</p>
+                </article>
+                    <article class="benefit-card">
+                    <h3>Практические задания</h3>
+                    <p>Получи реальный опыт разработки, работая над реальными проектами под руководством опытных наставников.</p>
+                <p>Закрепляй HTML, CSS и JavaScript на небольших задачах и проектах.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <h3>Обратная связь</h3>
+                    <p>Получай обратную связь от наставников и улучшай свои навыки.</p>
+                    
+                </article>
+                </div>
+            </section>
+           
+            <section class="request" id="request">
+                <h2>Оставить заявку</h2>
+                <p>Хотите начать обучение? Оставьте заявку и наш менеджер свяжется с вами в ближайшее время.</p>
+                <form>
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <button type="submit">Отправить</button>
+                </form>
+            </section>
+        
+        
+    </main>
+    <footer class="footer">
+            <p>СтартКод учись в своем темпе и закрепляи каждую тему практикой.</p>
+            <p>тел. +7 (999) 999-99-99</p>
+            <p>email:starcode@g.com</p>
+        </footer> 
+    
+</body>
+</html>
+
+<!--
+1) Добавил стили для фокуса на ссылках в навигации, чтобы улучшить доступность для пользователей, использующих клавиатуру для навигации. Теперь при фокусе на ссылке будет отображаться контур, что поможет пользователям видеть, на каком элементе они находятся.
+.header a:focus-visible {
+    outline: 2px solid #f5c76b;
+    outline-offset: 4px;
+}
+
+2) textarea id="message" name="message" required></textarea> Добавил ей стилей так как можно растянуть мышью вширь, и оно может вылезти за карточку:
+textarea {
+    max-width: 100%;
+    resize: vertical;
+}   
+
+3) Первый шаг во Frontend в разделе "Ты освоишь" у меня было просто текст <p> HTML CSS JS TS </p>
+но после решил что стоит сделать его списком: 
+<p>Ты освоишь:</p>
+                <ul>
+                    <li>HTML</li> 
+                    <li>CSS</li>
+                    <li>JS</li> 
+                    <li>TS</li>
+                    
+                </ul> 
+
+-->
